@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------->8
+[2026-03-25T05:54:41.985419494Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/vinod/.docker/contexts
+[2026-03-25T05:54:41.996889094Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/vinod/.docker/contexts os.Symlink <HOME>/.docker/contexts -> /mnt/c/Users/vinod/.docker/contexts
+-------------------------------------------------------------------------------->8
+[2026-03-25T05:54:42.551376794Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.aws, linkPath = <HOME>/.aws
+-------------------------------------------------------------------------------->8
+[2026-03-25T05:54:43.250278894Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.azure, linkPath = <HOME>/.azure
+-------------------------------------------------------------------------------->8
+[2026-03-25T05:54:43.891643894Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-03-25T17:33:49.709113027Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/vinod/.docker/contexts
+[2026-03-25T17:33:49.718366027Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/vinod/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-03-25T17:33:50.265998427Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.aws, linkPath = <HOME>/.aws
+[2026-03-25T17:33:50.275431027Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/vinod/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-03-25T17:33:50.856745227Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.azure, linkPath = <HOME>/.azure
+[2026-03-25T17:33:50.870098127Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/vinod/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-03-25T17:33:51.427876427Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/vinod/.docker/features.json, linkPath = ~/.docker/features.json
